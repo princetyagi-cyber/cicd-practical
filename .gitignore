@@ -1,0 +1,7 @@
+.env
+*.pem
+*.ppk
+id_rsa
+id_rsa.pub
+private
+private.pu
