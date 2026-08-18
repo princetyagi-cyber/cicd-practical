@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: simple-cicd-web
+    container_name: cicd-html-web
     restart: unless-stopped
     ports:
       - "8080:80"
